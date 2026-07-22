@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Idiom Catcher</string>
+    <string name="dashboard_title">IDIOM CATCHER</string>
+    <string name="category_idiom_count">%1$d idioms</string>
+    <string name="idiom_section_meaning">Meaning of the idiom</string>
+    <string name="idiom_section_example">Example</string>
+    <string name="idiom_section_origin">Origin</string>
+    <string name="idiom_no_examples">No examples available</string>
+    <string name="back_button_description">Back</string>
+</resources>

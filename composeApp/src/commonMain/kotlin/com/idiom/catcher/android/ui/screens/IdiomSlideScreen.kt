@@ -1,0 +1,92 @@
+package com.idiom.catcher.android.ui.screens
+
+import androidx.compose.foundation.ExperimentalFoundationApi
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.pager.HorizontalPager
+import androidx.compose.foundation.pager.rememberPagerState
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.ArrowBack
+import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.Scaffold
+import androidx.compose.material3.Text
+import androidx.compose.material3.TopAppBar
+import androidx.compose.material3.TopAppBarDefaults
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.unit.dp
+import com.idiom.cathcer.data.model.IdiomSet
+import com.idiom.catcher.android.ui.component.IdiomSlideCard
+import com.idiom.catcher.android.ui.theme.Neutral50
+import com.idiom.catcher.android.ui.theme.Neutral500
+import com.idiom.catcher.android.ui.theme.Neutral900
+import com.idiom.catcher.android.ui.theme.textStyleRegular13
+import com.idiom.catcher.android.ui.theme.textStyleSemibold17
+import idiomcatcherandroid.composeapp.generated.resources.Res
+import idiomcatcherandroid.composeapp.generated.resources.back_button_description
+import org.jetbrains.compose.resources.stringResource
+
+@OptIn(ExperimentalMaterial3Api::class, ExperimentalFoundationApi::class)
+@Composable
+fun IdiomSlideScreen(
+    idiomSet: IdiomSet,
+    onBackClick: () -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    val pagerState = rememberPagerState(pageCount = { idiomSet.idioms.size })
+
+    Scaffold(
+        modifier = modifier,
+        containerColor = Neutral50,
+        topBar = {
+            TopAppBar(
+                title = {
+                    Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                        Text(
+                            text = idiomSet.name,
+                            style = textStyleSemibold17(color = Neutral900),
+                        )
+                        Text(
+                            text = "${pagerState.currentPage + 1}/${idiomSet.idioms.size}",
+                            style = textStyleRegular13(color = Neutral500),
+                        )
+                    }
+                },
+                navigationIcon = {
+                    IconButton(onClick = onBackClick) {
+                        Icon(
+                            imageVector = Icons.AutoMirrored.Filled.ArrowBack,
+                            contentDescription = stringResource(Res.string.back_button_description),
+                            tint = Neutral900,
+                        )
+                    }
+                },
+                colors = TopAppBarDefaults.topAppBarColors(
+                    containerColor = Neutral50,
+                ),
+            )
+        },
+    ) { padding ->
+        Box(
+            modifier = Modifier
+                .fillMaxSize()
+                .padding(padding)
+                .padding(horizontal = 12.dp, vertical = 8.dp),
+        ) {
+            HorizontalPager(
+                state = pagerState,
+                modifier = Modifier.fillMaxSize(),
+            ) { page ->
+                IdiomSlideCard(
+                    idiom = idiomSet.idioms[page],
+                    modifier = Modifier.fillMaxSize(),
+                )
+            }
+        }
+    }
+}
