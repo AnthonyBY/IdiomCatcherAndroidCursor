@@ -11,3 +11,8 @@ captures
 *.apk
 *.ap_
 *.aab
+
+# Release signing (never commit)
+keystore.properties
+*.jks
+*.keystore
