@@ -3,7 +3,7 @@ package com.idiom.catcher.android.ui.component
 import idiomcatcherandroid.composeapp.generated.resources.Res
 import idiomcatcherandroid.composeapp.generated.resources.*
 
-// Generated image mapping for all 305 idiom images
+// Generated image mapping for all 323 idiom images
 val idiomImageMap = mapOf(
     // Animals (31)
     "animal0" to Res.drawable.animal0,
@@ -38,7 +38,7 @@ val idiomImageMap = mapOf(
     "animal29" to Res.drawable.animal29,
     "animal30" to Res.drawable.animal30,
 
-    // Baseball (74)
+    // Baseball (73)
     "baseball1" to Res.drawable.baseball1,
     "baseball2" to Res.drawable.baseball2,
     "baseball3" to Res.drawable.baseball3,
@@ -56,9 +56,10 @@ val idiomImageMap = mapOf(
     "baseball15" to Res.drawable.baseball15,
     "baseball16" to Res.drawable.baseball16,
     "baseball17" to Res.drawable.baseball17,
+    "baseball39" to Res.drawable.baseball39,
     "baseball18" to Res.drawable.baseball18,
-    "baseball19" to Res.drawable.baseball19,
     "baseball20" to Res.drawable.baseball20,
+    "baseball19" to Res.drawable.baseball19,
     "baseball21" to Res.drawable.baseball21,
     "baseball22" to Res.drawable.baseball22,
     "baseball23" to Res.drawable.baseball23,
@@ -77,9 +78,7 @@ val idiomImageMap = mapOf(
     "baseball36" to Res.drawable.baseball36,
     "baseball37" to Res.drawable.baseball37,
     "baseball38" to Res.drawable.baseball38,
-    "baseball39" to Res.drawable.baseball39,
     "baseball40" to Res.drawable.baseball40,
-
     "baseball42" to Res.drawable.baseball42,
     "baseball43" to Res.drawable.baseball43,
     "baseball44" to Res.drawable.baseball44,
@@ -100,18 +99,19 @@ val idiomImageMap = mapOf(
     "baseball59" to Res.drawable.baseball59,
     "baseball60" to Res.drawable.baseball60,
     "baseball61" to Res.drawable.baseball61,
-    "baseball62" to Res.drawable.baseball62,
     "baseball63" to Res.drawable.baseball63,
+    "baseball62" to Res.drawable.baseball62,
     "baseball64" to Res.drawable.baseball64,
     "baseball65" to Res.drawable.baseball65,
     "baseball66" to Res.drawable.baseball66,
     "baseball67" to Res.drawable.baseball67,
     "baseball68" to Res.drawable.baseball68,
-
     "baseball70" to Res.drawable.baseball70,
     "baseball71" to Res.drawable.baseball71,
     "baseball72" to Res.drawable.baseball72,
     "baseball73" to Res.drawable.baseball73,
+    "baseball74" to Res.drawable.baseball74,
+    "baseball76" to Res.drawable.baseball76,
 
     // Body Parts (15)
     "bodyPart1" to Res.drawable.bodyPart1,
@@ -128,6 +128,7 @@ val idiomImageMap = mapOf(
     "bodyPart12" to Res.drawable.bodyPart12,
     "bodyPart13" to Res.drawable.bodyPart13,
     "bodyPart14" to Res.drawable.bodyPart14,
+    "bodyPart15" to Res.drawable.bodyPart15,
 
     // Clothes (20)
     "cloth1" to Res.drawable.cloth1,
@@ -149,9 +150,29 @@ val idiomImageMap = mapOf(
     "cloth17" to Res.drawable.cloth17,
     "cloth18" to Res.drawable.cloth18,
     "cloth19" to Res.drawable.cloth19,
+    "cloth20" to Res.drawable.cloth20,
 
-    // Colors (1)
-    "color0" to Res.drawable.color1,
+    // Colors (20)
+    "color1" to Res.drawable.color1,
+    "color2" to Res.drawable.color2,
+    "color3" to Res.drawable.color3,
+    "color4" to Res.drawable.color4,
+    "color5" to Res.drawable.color5,
+    "color6" to Res.drawable.color6,
+    "color7" to Res.drawable.color7,
+    "color8" to Res.drawable.color8,
+    "color9" to Res.drawable.color9,
+    "color10" to Res.drawable.color10,
+    "color11" to Res.drawable.color11,
+    "color12" to Res.drawable.color12,
+    "color13" to Res.drawable.color13,
+    "color14" to Res.drawable.color14,
+    "color15" to Res.drawable.color15,
+    "color16" to Res.drawable.color16,
+    "color17" to Res.drawable.color17,
+    "color18" to Res.drawable.color18,
+    "color19" to Res.drawable.color19,
+    "color20" to Res.drawable.color20,
 
     // Communication (20)
     "comm1" to Res.drawable.comm1,
@@ -173,6 +194,7 @@ val idiomImageMap = mapOf(
     "comm17" to Res.drawable.comm17,
     "comm18" to Res.drawable.comm18,
     "comm19" to Res.drawable.comm19,
+    "comm20" to Res.drawable.comm20,
 
     // Finance (12)
     "finance1" to Res.drawable.finance1,
@@ -186,6 +208,7 @@ val idiomImageMap = mapOf(
     "finance9" to Res.drawable.finance9,
     "finance10" to Res.drawable.finance10,
     "finance11" to Res.drawable.finance11,
+    "finance12" to Res.drawable.finance12,
 
     // Food (20)
     "food1" to Res.drawable.food1,
@@ -207,6 +230,7 @@ val idiomImageMap = mapOf(
     "food17" to Res.drawable.food17,
     "food18" to Res.drawable.food18,
     "food19" to Res.drawable.food19,
+    "food20" to Res.drawable.food20,
 
     // Latin (20)
     "latin1" to Res.drawable.latin1,
@@ -228,6 +252,7 @@ val idiomImageMap = mapOf(
     "latin17" to Res.drawable.latin17,
     "latin18" to Res.drawable.latin18,
     "latin19" to Res.drawable.latin19,
+    "latin20" to Res.drawable.latin20,
 
     // Money (20)
     "money1" to Res.drawable.money1,
@@ -249,6 +274,7 @@ val idiomImageMap = mapOf(
     "money17" to Res.drawable.money17,
     "money18" to Res.drawable.money18,
     "money19" to Res.drawable.money19,
+    "money20" to Res.drawable.money20,
 
     // Tech (20)
     "tech1" to Res.drawable.tech1,
@@ -270,6 +296,7 @@ val idiomImageMap = mapOf(
     "tech17" to Res.drawable.tech17,
     "tech18" to Res.drawable.tech18,
     "tech19" to Res.drawable.tech19,
+    "tech20" to Res.drawable.tech20,
 
     // Trump (12)
     "trump1" to Res.drawable.trump1,
@@ -283,6 +310,7 @@ val idiomImageMap = mapOf(
     "trump9" to Res.drawable.trump9,
     "trump10" to Res.drawable.trump10,
     "trump11" to Res.drawable.trump11,
+    "trump12" to Res.drawable.trump12,
 
     // Ukraine (10)
     "ukraine1" to Res.drawable.ukraine1,
@@ -294,6 +322,7 @@ val idiomImageMap = mapOf(
     "ukraine7" to Res.drawable.ukraine7,
     "ukraine8" to Res.drawable.ukraine8,
     "ukraine9" to Res.drawable.ukraine9,
+    "ukraine10" to Res.drawable.ukraine10,
 
     // Weather (10)
     "weather1" to Res.drawable.weather1,
@@ -305,6 +334,7 @@ val idiomImageMap = mapOf(
     "weather7" to Res.drawable.weather7,
     "weather8" to Res.drawable.weather8,
     "weather9" to Res.drawable.weather9,
+    "weather10" to Res.drawable.weather10,
 
     // Work (20)
     "work1" to Res.drawable.work1,
@@ -326,4 +356,5 @@ val idiomImageMap = mapOf(
     "work17" to Res.drawable.work17,
     "work18" to Res.drawable.work18,
     "work19" to Res.drawable.work19,
+    "work20" to Res.drawable.work20,
 )

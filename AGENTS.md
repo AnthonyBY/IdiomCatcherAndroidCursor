@@ -1,0 +1,3 @@
+- Treat English (United States) as the default Play listing language; Russian is an extra translation.
+- Keep the Play app name within 30 characters, the short description within 80, and the full description within 4000.
+- Leave practice, gamification and subscriptions out of the Play listing text, since Android lacks them.
