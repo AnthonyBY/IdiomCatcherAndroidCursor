@@ -53,26 +53,26 @@ sdk.dir=/Users/YOUR_USERNAME/Library/Android/sdk
 **Option B — Gradle directly** (device or emulator must already be running):
 
 ```bash
-./gradlew :composeApp:installDebug
+./gradlew :IdiomCatcher:installDebug
 ```
 
 **Option C — Android Studio**
 
-Open the project and run the `composeApp` configuration.
+Open the project and run the `IdiomCatcher` configuration.
 
 ### Build APK only
 
 ```bash
-./gradlew :composeApp:assembleDebug
+./gradlew :IdiomCatcher:assembleDebug
 ```
 
-Output: `composeApp/build/outputs/apk/debug/composeApp-debug.apk`
+Output: `IdiomCatcher/build/outputs/apk/debug/IdiomCatcher-debug.apk`
 
 ## Project structure
 
 ```
 IdiomCatcherAndroid/
-├── composeApp/              # Android UI (Jetpack Compose)
+├── IdiomCatcher/              # Android UI (Jetpack Compose)
 │   └── src/commonMain/      # Screens, components, theme, images
 ├── core/data/               # Idiom models and category data
 ├── run.sh                   # Install & launch helper script

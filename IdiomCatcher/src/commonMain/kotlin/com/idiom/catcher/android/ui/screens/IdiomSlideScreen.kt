@@ -31,8 +31,8 @@ import com.idiom.catcher.android.ui.theme.Neutral500
 import com.idiom.catcher.android.ui.theme.Neutral900
 import com.idiom.catcher.android.ui.theme.textStyleRegular13
 import com.idiom.catcher.android.ui.theme.textStyleSemibold17
-import idiomcatcherandroid.composeapp.generated.resources.Res
-import idiomcatcherandroid.composeapp.generated.resources.back_button_description
+import idiomcatcherandroid.idiomcatcher.generated.resources.Res
+import idiomcatcherandroid.idiomcatcher.generated.resources.back_button_description
 import org.jetbrains.compose.resources.stringResource
 
 @OptIn(

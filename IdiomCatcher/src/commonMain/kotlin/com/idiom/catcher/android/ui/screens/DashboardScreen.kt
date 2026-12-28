@@ -18,8 +18,8 @@ import com.idiom.cathcer.data.model.IdiomSet
 import com.idiom.catcher.android.ui.component.CategoryCard
 import com.idiom.catcher.android.ui.theme.Neutral900
 import com.idiom.catcher.android.ui.theme.textStyleBold17
-import idiomcatcherandroid.composeapp.generated.resources.Res
-import idiomcatcherandroid.composeapp.generated.resources.dashboard_title
+import idiomcatcherandroid.idiomcatcher.generated.resources.Res
+import idiomcatcherandroid.idiomcatcher.generated.resources.dashboard_title
 import org.jetbrains.compose.resources.stringResource
 
 @Composable

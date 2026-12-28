@@ -56,5 +56,5 @@ if ! device_ready; then
 fi
 
 cd "$ROOT_DIR"
-./gradlew :composeApp:installDebug
+./gradlew :IdiomCatcher:installDebug
 $ADB shell am start -n com.idiom.catcher.android/.MainActivity

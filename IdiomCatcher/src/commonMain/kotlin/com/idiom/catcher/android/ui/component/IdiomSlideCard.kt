@@ -26,12 +26,12 @@ import com.idiom.catcher.android.ui.theme.ShadesWhite
 import com.idiom.catcher.android.ui.theme.textStyleBold28
 import com.idiom.catcher.android.ui.theme.textStyleRegular15
 import com.idiom.catcher.android.ui.theme.textStyleSemibold13
-import idiomcatcherandroid.composeapp.generated.resources.Res
-import idiomcatcherandroid.composeapp.generated.resources.animal0
-import idiomcatcherandroid.composeapp.generated.resources.idiom_no_examples
-import idiomcatcherandroid.composeapp.generated.resources.idiom_section_example
-import idiomcatcherandroid.composeapp.generated.resources.idiom_section_meaning
-import idiomcatcherandroid.composeapp.generated.resources.idiom_section_origin
+import idiomcatcherandroid.idiomcatcher.generated.resources.Res
+import idiomcatcherandroid.idiomcatcher.generated.resources.animal0
+import idiomcatcherandroid.idiomcatcher.generated.resources.idiom_no_examples
+import idiomcatcherandroid.idiomcatcher.generated.resources.idiom_section_example
+import idiomcatcherandroid.idiomcatcher.generated.resources.idiom_section_meaning
+import idiomcatcherandroid.idiomcatcher.generated.resources.idiom_section_origin
 import org.jetbrains.compose.resources.painterResource
 import org.jetbrains.compose.resources.stringResource
 

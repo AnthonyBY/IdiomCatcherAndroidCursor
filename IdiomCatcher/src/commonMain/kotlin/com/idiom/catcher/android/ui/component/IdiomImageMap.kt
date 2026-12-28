@@ -1,7 +1,7 @@
 package com.idiom.catcher.android.ui.component
 
-import idiomcatcherandroid.composeapp.generated.resources.Res
-import idiomcatcherandroid.composeapp.generated.resources.*
+import idiomcatcherandroid.idiomcatcher.generated.resources.Res
+import idiomcatcherandroid.idiomcatcher.generated.resources.*
 
 // Generated image mapping for all 323 idiom images
 val idiomImageMap = mapOf(
