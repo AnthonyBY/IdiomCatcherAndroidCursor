@@ -26,6 +26,6 @@
       applicationId="com.idiom.cathcer.data"
       generatedSourceFolders="build/generated/ap_generated_sources/release/out"
       generatedResourceFolders="build/generated/res/resValues/release"
-      desugaredMethodsFiles="/Users/Anthony/.gradle/caches/8.14.3/transforms/8e2bb640e5e99211bb1a936a241e0407/transformed/D8BackportedDesugaredMethods.txt">
+      desugaredMethodsFiles="/Users/Anthony/.gradle/caches/8.14.3/transforms/7e6029d8b66d6c01d1f7a1a4bc2f43fa/transformed/D8BackportedDesugaredMethods.txt">
   </artifact>
 </variant>

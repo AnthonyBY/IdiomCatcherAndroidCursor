@@ -1,16 +1,16 @@
 -- Merging decision tree log ---
 manifest
-ADDED from /Users/Anthony/Development/IdiomCatcherAndroid/core/data/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest3173548504312765135.xml:2:13-83
-INJECTED from /Users/Anthony/Development/IdiomCatcherAndroid/core/data/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest3173548504312765135.xml:2:13-83
+ADDED from /Users/Anthony/Development/IdiomCatcherAndroid/core/data/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest15084239398502841455.xml:2:13-83
+INJECTED from /Users/Anthony/Development/IdiomCatcherAndroid/core/data/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest15084239398502841455.xml:2:13-83
 	package
-		INJECTED from /Users/Anthony/Development/IdiomCatcherAndroid/core/data/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest3173548504312765135.xml
+		INJECTED from /Users/Anthony/Development/IdiomCatcherAndroid/core/data/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest15084239398502841455.xml
 	xmlns:android
-		ADDED from /Users/Anthony/Development/IdiomCatcherAndroid/core/data/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest3173548504312765135.xml:2:23-81
+		ADDED from /Users/Anthony/Development/IdiomCatcherAndroid/core/data/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest15084239398502841455.xml:2:23-81
 uses-sdk
-INJECTED from /Users/Anthony/Development/IdiomCatcherAndroid/core/data/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest3173548504312765135.xml reason: use-sdk injection requested
-INJECTED from /Users/Anthony/Development/IdiomCatcherAndroid/core/data/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest3173548504312765135.xml
-INJECTED from /Users/Anthony/Development/IdiomCatcherAndroid/core/data/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest3173548504312765135.xml
+INJECTED from /Users/Anthony/Development/IdiomCatcherAndroid/core/data/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest15084239398502841455.xml reason: use-sdk injection requested
+INJECTED from /Users/Anthony/Development/IdiomCatcherAndroid/core/data/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest15084239398502841455.xml
+INJECTED from /Users/Anthony/Development/IdiomCatcherAndroid/core/data/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest15084239398502841455.xml
 	android:targetSdkVersion
-		INJECTED from /Users/Anthony/Development/IdiomCatcherAndroid/core/data/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest3173548504312765135.xml
+		INJECTED from /Users/Anthony/Development/IdiomCatcherAndroid/core/data/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest15084239398502841455.xml
 	android:minSdkVersion
-		INJECTED from /Users/Anthony/Development/IdiomCatcherAndroid/core/data/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest3173548504312765135.xml
+		INJECTED from /Users/Anthony/Development/IdiomCatcherAndroid/core/data/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest15084239398502841455.xml
