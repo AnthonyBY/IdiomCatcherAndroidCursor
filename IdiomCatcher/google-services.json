@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "372317404106",
+    "project_id": "idiomcatcher-4a895",
+    "storage_bucket": "idiomcatcher-4a895.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:372317404106:android:bdbb58fdcad8ee2317ed33",
+        "android_client_info": {
+          "package_name": "com.idiom.catcher.android"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAUfKlMBby0qCzCHSrruXVcX9CAI_QIeV4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -16,8 +16,9 @@ class MainActivity : ComponentActivity() {
             navigationBarStyle = SystemBarStyle.light(Color.TRANSPARENT, Color.argb(0x80, 0x1B, 0x1B, 0x1B)),
         )
         super.onCreate(savedInstanceState)
+        val analytics = FirebaseAppAnalytics(this)
         setContent {
-            App()
+            App(analytics)
         }
     }
 }
