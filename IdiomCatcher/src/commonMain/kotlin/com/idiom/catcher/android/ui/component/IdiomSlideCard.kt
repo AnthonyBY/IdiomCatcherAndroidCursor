@@ -21,9 +21,11 @@ import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.unit.dp
 import com.idiom.cathcer.data.model.Idiom
 import com.idiom.catcher.android.ui.theme.Neutral400
+import com.idiom.catcher.android.ui.theme.Neutral500
 import com.idiom.catcher.android.ui.theme.Neutral900
 import com.idiom.catcher.android.ui.theme.ShadesWhite
 import com.idiom.catcher.android.ui.theme.textStyleBold28
+import com.idiom.catcher.android.ui.theme.textStyleRegular13
 import com.idiom.catcher.android.ui.theme.textStyleRegular15
 import com.idiom.catcher.android.ui.theme.textStyleSemibold13
 import idiomcatcherandroid.idiomcatcher.generated.resources.Res
@@ -32,12 +34,15 @@ import idiomcatcherandroid.idiomcatcher.generated.resources.idiom_no_examples
 import idiomcatcherandroid.idiomcatcher.generated.resources.idiom_section_example
 import idiomcatcherandroid.idiomcatcher.generated.resources.idiom_section_meaning
 import idiomcatcherandroid.idiomcatcher.generated.resources.idiom_section_origin
+import idiomcatcherandroid.idiomcatcher.generated.resources.translation_hint
 import org.jetbrains.compose.resources.painterResource
 import org.jetbrains.compose.resources.stringResource
 
 @Composable
 fun IdiomSlideCard(
     idiom: Idiom,
+    tappedWord: TappedWord?,
+    onWordTap: (TappedWord) -> Unit,
     modifier: Modifier = Modifier,
 ) {
     Card(
@@ -67,20 +72,31 @@ fun IdiomSlideCard(
                     .padding(horizontal = 4.dp, vertical = 8.dp)
                     .verticalScroll(rememberScrollState()),
             ) {
-                Text(
+                TappableText(
                     text = idiom.title,
                     style = textStyleBold28(color = Neutral900),
+                    tappedWord = tappedWord,
+                    onWordTap = onWordTap,
+                )
+                Spacer(Modifier.height(4.dp))
+                Text(
+                    text = stringResource(Res.string.translation_hint),
+                    style = textStyleRegular13(color = Neutral500),
                 )
                 Spacer(Modifier.height(16.dp))
                 IdiomSection(
                     title = stringResource(Res.string.idiom_section_meaning),
                     content = idiom.meaning,
+                    tappedWord = tappedWord,
+                    onWordTap = onWordTap,
                 )
                 if (idiom.origin.isNotBlank()) {
                     Spacer(Modifier.height(16.dp))
                     IdiomSection(
                         title = stringResource(Res.string.idiom_section_origin),
                         content = idiom.origin,
+                        tappedWord = tappedWord,
+                        onWordTap = onWordTap,
                     )
                 }
                 Spacer(Modifier.height(16.dp))
@@ -89,6 +105,8 @@ fun IdiomSlideCard(
                     content = idiom.examples.ifBlank {
                         stringResource(Res.string.idiom_no_examples)
                     },
+                    tappedWord = tappedWord,
+                    onWordTap = onWordTap,
                 )
             }
         }
@@ -96,15 +114,22 @@ fun IdiomSlideCard(
 }
 
 @Composable
-private fun IdiomSection(title: String, content: String) {
+private fun IdiomSection(
+    title: String,
+    content: String,
+    tappedWord: TappedWord?,
+    onWordTap: (TappedWord) -> Unit,
+) {
     Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
         Text(
             text = title.uppercase(),
             style = textStyleSemibold13(color = Neutral400),
         )
-        Text(
+        TappableText(
             text = content,
             style = textStyleRegular15(color = Neutral900),
+            tappedWord = tappedWord,
+            onWordTap = onWordTap,
         )
     }
 }

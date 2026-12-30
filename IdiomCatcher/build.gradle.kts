@@ -21,8 +21,11 @@ kotlin {
             implementation(compose.preview)
             implementation(libs.androidx.activity.compose)
             implementation(libs.androidx.core.ktx)
+            // Not used directly. Replaces the outdated 1.1.0 that Google Play services pulls in.
+            implementation(libs.androidx.fragment)
             implementation(project.dependencies.platform(libs.firebase.bom))
             implementation(libs.firebase.analytics)
+            implementation(libs.mlkit.translate)
         }
         commonMain.dependencies {
             implementation(compose.runtime)

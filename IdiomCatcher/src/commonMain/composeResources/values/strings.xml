@@ -7,4 +7,13 @@
     <string name="idiom_section_origin">Origin</string>
     <string name="idiom_no_examples">No examples available</string>
     <string name="back_button_description">Back</string>
+    <string name="translation_hint">Tap a word to translate it</string>
+    <string name="translation_choose_language">Translate into</string>
+    <string name="translation_change_language">Language: %1$s</string>
+    <string name="translation_download_needed">Download %1$s once (about 30 MB), and translation will work offline.</string>
+    <string name="translation_download">Download</string>
+    <string name="translation_downloading">Downloading %1$s…</string>
+    <string name="translation_failed">Could not translate. Check your connection and try again.</string>
+    <string name="translation_retry">Try again</string>
+    <string name="translation_attribution">Powered by Google Translate</string>
 </resources>

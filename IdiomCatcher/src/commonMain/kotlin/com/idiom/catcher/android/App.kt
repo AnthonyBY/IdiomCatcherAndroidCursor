@@ -9,12 +9,13 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import com.idiom.cathcer.data.IdiomsDataSource
+import com.idiom.catcher.android.translation.WordTranslator
 import com.idiom.catcher.android.ui.screens.DashboardScreen
 import com.idiom.catcher.android.ui.screens.IdiomSlideScreen
 import com.idiom.catcher.android.ui.theme.IdiomCatcherTheme
 
 @Composable
-fun App(analytics: Analytics) {
+fun App(analytics: Analytics, translator: WordTranslator) {
     IdiomCatcherTheme {
         var selectedSetId by rememberSaveable { mutableStateOf<String?>(null) }
         val selectedSet = selectedSetId?.let { id ->
@@ -37,6 +38,7 @@ fun App(analytics: Analytics) {
         } else {
             IdiomSlideScreen(
                 idiomSet = selectedSet,
+                translator = translator,
                 onBackClick = { selectedSetId = null },
                 modifier = Modifier.fillMaxSize(),
             )

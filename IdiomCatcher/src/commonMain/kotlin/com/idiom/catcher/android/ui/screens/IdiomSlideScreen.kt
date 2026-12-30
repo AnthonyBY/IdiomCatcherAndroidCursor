@@ -19,13 +19,20 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.ExperimentalComposeUiApi
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.backhandler.BackHandler
 import androidx.compose.ui.unit.dp
 import com.idiom.cathcer.data.model.IdiomSet
+import com.idiom.catcher.android.translation.WordTranslator
 import com.idiom.catcher.android.ui.component.IdiomSlideCard
+import com.idiom.catcher.android.ui.component.TappedWord
+import com.idiom.catcher.android.ui.component.TranslationSheet
 import com.idiom.catcher.android.ui.theme.Neutral50
 import com.idiom.catcher.android.ui.theme.Neutral500
 import com.idiom.catcher.android.ui.theme.Neutral900
@@ -43,12 +50,14 @@ import org.jetbrains.compose.resources.stringResource
 @Composable
 fun IdiomSlideScreen(
     idiomSet: IdiomSet,
+    translator: WordTranslator,
     onBackClick: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
     BackHandler(onBack = onBackClick)
 
     val pagerState = rememberPagerState(pageCount = { idiomSet.idioms.size })
+    var tappedWord by remember { mutableStateOf<TappedWord?>(null) }
 
     Scaffold(
         modifier = modifier,
@@ -95,9 +104,19 @@ fun IdiomSlideScreen(
             ) { page ->
                 IdiomSlideCard(
                     idiom = idiomSet.idioms[page],
+                    tappedWord = tappedWord,
+                    onWordTap = { tappedWord = it },
                     modifier = Modifier.fillMaxSize(),
                 )
             }
         }
+    }
+
+    tappedWord?.let {
+        TranslationSheet(
+            word = it.word,
+            translator = translator,
+            onDismiss = { tappedWord = null },
+        )
     }
 }

@@ -8,6 +8,8 @@ import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 
 class MainActivity : ComponentActivity() {
+    private lateinit var translator: MlKitWordTranslator
+
     override fun onCreate(savedInstanceState: Bundle?) {
         // The app has a light theme only, so keep dark system bar icons even in system dark mode.
         // The dark scrim applies to Android 7, which cannot draw dark navigation bar icons.
@@ -17,8 +19,14 @@ class MainActivity : ComponentActivity() {
         )
         super.onCreate(savedInstanceState)
         val analytics = FirebaseAppAnalytics(this)
+        translator = MlKitWordTranslator(this)
         setContent {
-            App(analytics)
+            App(analytics, translator)
         }
+    }
+
+    override fun onDestroy() {
+        super.onDestroy()
+        translator.close()
     }
 }

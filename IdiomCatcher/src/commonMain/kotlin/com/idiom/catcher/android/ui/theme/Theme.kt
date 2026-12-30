@@ -13,6 +13,7 @@ val Neutral500 = Color(0xFF7C7E80)
 val Neutral800 = Color(0xFF323333)
 val Neutral900 = Color(0xFF17181A)
 val ShadesWhite = Color(0xFFFFFFFF)
+val WordHighlight = Color(0xFFFFE08A)
 
 private val LightColorScheme = lightColorScheme(
     primary = Neutral900,

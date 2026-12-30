@@ -30,11 +30,14 @@ Idiom Catcher is an engaging way to improve your spoken English. It is for anyon
 – A picture is worth a thousand words. Illustrated cards help each phrase stick.
 – See it in action. Short examples show how the idiom is used.
 – Dig deeper. Read where the idiom comes from.
+– Tap to translate. Tap any word on a card to see it in your language.
 
 323 idioms in 16 sets:
 Latin, Food, Animals, Weather, Work, Technology, Finance, Money, Clothes, Communication, Colors, Body Parts, Baseball, Donald Trump, and Ukraine.
 
 Open any set and swipe. Nothing is locked, and you do not need an account.
+
+Word translation is powered by Google Translate: https://cloud.google.com/translate
 
 Privacy Policy: https://idiomcatcher.com/privacyPolicy.html
 Terms & Conditions: https://idiomcatcher.com/termsAndCondition.html
@@ -62,11 +65,14 @@ Idiom Catcher помогает говорить по-английски увер
 – Картинка запоминается лучше текста. У каждой идиомы своя иллюстрация.
 – Пример показывает, как фраза звучит в речи.
 – Происхождение объясняет, откуда она взялась.
+– Незнакомое слово можно нажать и сразу увидеть перевод.
 
 323 идиомы в 16 наборах:
 латынь, еда, животные, погода, работа, технологии, финансы, деньги, одежда, общение, цвета, части тела, бейсбол, Дональд Трамп и Украина.
 
 Любой набор открывается сразу. Аккаунт не нужен, закрытых тем нет.
+
+Перевод слов работает на Google Translate: https://cloud.google.com/translate
 
 Privacy Policy: https://idiomcatcher.com/privacyPolicy.html
 Terms & Conditions: https://idiomcatcher.com/termsAndCondition.html

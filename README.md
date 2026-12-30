@@ -10,6 +10,7 @@ This app is intentionally minimal: browse idiom categories and swipe through car
 
 - **All idiom bundles unlocked** — 16 categories including Animals, Food, Latin, Weather, Baseball, Work, Technology, and more
 - **Slide-style viewer** — swipe horizontally through idioms with title, meaning, origin, and examples
+- **Tap to translate** — tap any word on a card to translate it on the device with ML Kit, powered by [Google Translate](https://cloud.google.com/translate)
 - **Simple dashboard** — grid of categories with cover images and idiom counts
 
 ## Requirements
