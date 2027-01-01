@@ -13,6 +13,7 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
@@ -21,11 +22,6 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.unit.dp
 import com.idiom.cathcer.data.model.IdiomSet
-import com.idiom.catcher.android.ui.theme.Neutral200
-import com.idiom.catcher.android.ui.theme.Neutral50
-import com.idiom.catcher.android.ui.theme.Neutral800
-import com.idiom.catcher.android.ui.theme.Neutral900
-import com.idiom.catcher.android.ui.theme.ShadesWhite
 import com.idiom.catcher.android.ui.theme.textStyleBold17
 import com.idiom.catcher.android.ui.theme.textStyleRegular14
 import idiomcatcherandroid.idiomcatcher.generated.resources.Res
@@ -78,8 +74,8 @@ fun CategoryCard(
         modifier = modifier
             .size(width = 173.dp, height = 220.dp)
             .clip(RoundedCornerShape(12.dp))
-            .background(ShadesWhite)
-            .border(1.dp, Neutral200, RoundedCornerShape(12.dp))
+            .background(MaterialTheme.colorScheme.surface)
+            .border(1.dp, MaterialTheme.colorScheme.outline, RoundedCornerShape(12.dp))
             .clickable(onClick = onClick)
             .padding(start = 3.dp, top = 3.dp, end = 3.dp, bottom = 14.dp),
         verticalArrangement = Arrangement.spacedBy(8.dp),
@@ -89,7 +85,7 @@ fun CategoryCard(
                 .weight(1f)
                 .fillMaxWidth()
                 .clip(RoundedCornerShape(12.dp))
-                .background(Neutral50),
+                .background(MaterialTheme.colorScheme.background),
             contentAlignment = Alignment.Center,
         ) {
             Image(
@@ -106,7 +102,7 @@ fun CategoryCard(
             ) {
                 Text(
                     text = stringResource(Res.string.category_idiom_count, idiomSet.idioms.size),
-                    style = textStyleRegular14(color = Neutral800),
+                    style = textStyleRegular14(color = MaterialTheme.colorScheme.onSurface),
                 )
             }
         }
@@ -118,7 +114,7 @@ fun CategoryCard(
         ) {
             Text(
                 text = idiomSet.name,
-                style = textStyleBold17(color = Neutral900),
+                style = textStyleBold17(color = MaterialTheme.colorScheme.onSurface),
             )
         }
     }

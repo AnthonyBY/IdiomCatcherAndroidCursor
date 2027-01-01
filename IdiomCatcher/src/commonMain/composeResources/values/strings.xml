@@ -16,4 +16,23 @@
     <string name="translation_failed">Could not translate. Check your connection and try again.</string>
     <string name="translation_retry">Try again</string>
     <string name="translation_attribution">Powered by Google Translate</string>
+    <string name="favorites_title">Favorites</string>
+    <string name="favorites_empty">No favorites yet. Tap the heart on a card to save an idiom here.</string>
+    <string name="favorite_description">Favorite</string>
+    <string name="search_placeholder">Search idioms</string>
+    <string name="search_clear">Clear search</string>
+    <string name="search_nothing_found">Nothing found. Try another word.</string>
+    <string name="swipe_hint">Swipe to see the next idiom. Tap any word to translate it.</string>
+    <string name="swipe_hint_dismiss">Got it</string>
+    <string name="settings_title">Settings</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_system">Same as system</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_feedback">Send feedback</string>
+    <string name="settings_share">Share app</string>
+    <string name="settings_rate">Rate app</string>
+    <string name="settings_privacy">Privacy Policy</string>
+    <string name="settings_terms">Terms &amp; Conditions</string>
+    <string name="settings_version">Version %1$s</string>
 </resources>

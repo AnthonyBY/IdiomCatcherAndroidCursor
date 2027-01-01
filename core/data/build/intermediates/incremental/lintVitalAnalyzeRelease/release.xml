@@ -6,7 +6,7 @@
     mergedManifest="build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml"
     proguardFiles="build/intermediates/default_proguard_files/global/proguard-android.txt-8.11.2"
     partialResultsDir="build/intermediates/lint_vital_partial_results/release/lintVitalAnalyzeRelease/out"
-    desugaredMethodsFiles="/Users/Anthony/.gradle/caches/8.14.3/transforms/c4faaa2d72f2349b9139a5eadd9710ae/transformed/D8BackportedDesugaredMethods.txt">
+    desugaredMethodsFiles="/Users/Anthony/.gradle/caches/8.14.3/transforms/4a8fd8fe86b7cf9718cc972427806a4c/transformed/D8BackportedDesugaredMethods.txt">
   <buildFeatures
       namespacing="REQUIRED"/>
   <sourceProviders>
@@ -26,6 +26,6 @@
       applicationId="com.idiom.cathcer.data"
       generatedSourceFolders="build/generated/ap_generated_sources/release/out"
       generatedResourceFolders="build/generated/res/resValues/release"
-      desugaredMethodsFiles="/Users/Anthony/.gradle/caches/8.14.3/transforms/c4faaa2d72f2349b9139a5eadd9710ae/transformed/D8BackportedDesugaredMethods.txt">
+      desugaredMethodsFiles="/Users/Anthony/.gradle/caches/8.14.3/transforms/4a8fd8fe86b7cf9718cc972427806a4c/transformed/D8BackportedDesugaredMethods.txt">
   </artifact>
 </variant>

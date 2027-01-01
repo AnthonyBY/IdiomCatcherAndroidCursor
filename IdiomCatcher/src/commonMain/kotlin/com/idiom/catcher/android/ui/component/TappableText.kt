@@ -1,6 +1,7 @@
 package com.idiom.catcher.android.ui.component
 
 import androidx.compose.foundation.gestures.detectTapGestures
+import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
@@ -16,7 +17,6 @@ import androidx.compose.ui.text.TextLayoutResult
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.buildAnnotatedString
 import com.idiom.catcher.android.translation.wordRangeAt
-import com.idiom.catcher.android.ui.theme.WordHighlight
 
 /** A word the user tapped, and where it is, so that the text can highlight it. */
 data class TappedWord(val text: String, val range: IntRange) {
@@ -35,12 +35,13 @@ fun TappableText(
     var layout by remember { mutableStateOf<TextLayoutResult?>(null) }
     val currentOnWordTap by rememberUpdatedState(onWordTap)
 
-    val styledText = remember(text, tappedWord) {
+    val highlight = MaterialTheme.colorScheme.tertiaryContainer
+    val styledText = remember(text, tappedWord, highlight) {
         buildAnnotatedString {
             append(text)
             if (tappedWord?.text == text) {
                 addStyle(
-                    style = SpanStyle(background = WordHighlight),
+                    style = SpanStyle(background = highlight),
                     start = tappedWord.range.first,
                     end = tappedWord.range.last + 1,
                 )

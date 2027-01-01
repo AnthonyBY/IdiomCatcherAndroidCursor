@@ -13,6 +13,7 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
@@ -20,10 +21,6 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.unit.dp
 import com.idiom.cathcer.data.model.Idiom
-import com.idiom.catcher.android.ui.theme.Neutral400
-import com.idiom.catcher.android.ui.theme.Neutral500
-import com.idiom.catcher.android.ui.theme.Neutral900
-import com.idiom.catcher.android.ui.theme.ShadesWhite
 import com.idiom.catcher.android.ui.theme.textStyleBold28
 import com.idiom.catcher.android.ui.theme.textStyleRegular13
 import com.idiom.catcher.android.ui.theme.textStyleRegular15
@@ -48,7 +45,7 @@ fun IdiomSlideCard(
     Card(
         modifier = modifier,
         shape = RoundedCornerShape(16.dp),
-        colors = CardDefaults.cardColors(containerColor = ShadesWhite),
+        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
         elevation = CardDefaults.cardElevation(defaultElevation = 4.dp),
     ) {
         Column(
@@ -74,14 +71,14 @@ fun IdiomSlideCard(
             ) {
                 TappableText(
                     text = idiom.title,
-                    style = textStyleBold28(color = Neutral900),
+                    style = textStyleBold28(color = MaterialTheme.colorScheme.onSurface),
                     tappedWord = tappedWord,
                     onWordTap = onWordTap,
                 )
                 Spacer(Modifier.height(4.dp))
                 Text(
                     text = stringResource(Res.string.translation_hint),
-                    style = textStyleRegular13(color = Neutral500),
+                    style = textStyleRegular13(color = MaterialTheme.colorScheme.onSurfaceVariant),
                 )
                 Spacer(Modifier.height(16.dp))
                 IdiomSection(
@@ -123,11 +120,11 @@ private fun IdiomSection(
     Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
         Text(
             text = title.uppercase(),
-            style = textStyleSemibold13(color = Neutral400),
+            style = textStyleSemibold13(color = MaterialTheme.colorScheme.onSurfaceVariant),
         )
         TappableText(
             text = content,
-            style = textStyleRegular15(color = Neutral900),
+            style = textStyleRegular15(color = MaterialTheme.colorScheme.onSurface),
             tappedWord = tappedWord,
             onWordTap = onWordTap,
         )
